@@ -2,7 +2,7 @@ const createBtn = document.querySelector("#createBtn");
 const notesBox = document.querySelector("#notesBox");
 
 
-// page load pe purane notes lana
+
 window.onload = () => {
     let notes = JSON.parse(localStorage.getItem("notes")) || [];
 
@@ -12,7 +12,7 @@ window.onload = () => {
 };
 
 
-// note banane ka function
+
 function addNote(text = "Write here...") {
 
     let note = document.createElement("p");
@@ -30,19 +30,18 @@ function addNote(text = "Write here...") {
     notesBox.appendChild(note);
 
 
-    // text change save karna
+    
     note.addEventListener("input", saveNotes);
 }
 
 
-// create button
 createBtn.addEventListener("click", () => {
     addNote();
     saveNotes();
 });
 
 
-// delete
+
 notesBox.addEventListener("click", (e)=>{
 
     if(e.target.classList.contains("delete")){
@@ -53,7 +52,7 @@ notesBox.addEventListener("click", (e)=>{
 });
 
 
-// localStorage me save
+
 function saveNotes(){
 
     let notes = [];
