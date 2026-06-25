@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./src/output.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body   class="bg-amber-950">
+    <div id="notesBox" class="container m-21 space-y-5 items-center ">
+        <h1 class="text-3xl text-pink-500 font-bold flex items-center">
+             <img src="notes.png" class="size-7">My Notes</h1>
+        <button id="createBtn" class="cursor-pointer font-semibold font-serif flex items-center  bg-pink-500 rounded-4xl hover:bg-blue-500 transition duration-500">
+            <img src="crete.webp" class="size-8">Create Note
+        </button>
+        <p contenteditable="true" 
+        class=" note bg-amber-50 text-black font-semibold rounded-xl         h-40 relative overflow-hidden p-2 ">
+
+    write here...
+    <img src="DEL.png" class=" delete   size-8 absolute bottom-2 right-2 cursor-pointer">
+
+</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
